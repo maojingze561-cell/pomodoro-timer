@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.pptx
+mbti-test.html
+create_pptx.py
